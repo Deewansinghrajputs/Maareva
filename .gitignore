@@ -8,6 +8,10 @@ node_modules/
 !.env.example
 *.local
 
+# Environment files
+.env
+.env.*
+
 # Frontend build
 frontend/dist/
 frontend/build/
@@ -39,4 +43,3 @@ Thumbs.db
 # Temporary files
 .tmp/
 temp/
-    
